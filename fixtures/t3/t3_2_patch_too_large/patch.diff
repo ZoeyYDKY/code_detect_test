@@ -1,0 +1,34 @@
+diff --git a/user.py b/user.py
+index aaaaaaa..bbbbbbb 100644
+--- a/user.py
++++ b/user.py
+@@
+-from typing import Optional
++from typing import Iterable, Optional
+ 
+ 
+ def normalize_email(value: str) -> str:
+-    return value.strip().lower()
++    if value is None:
++        return ""
++    return value.strip().lower()
+@@
+-def display_name(user):
+-    return user["name"]
++def display_name(user):
++    first_name = user["name"]
++    return first_name
+diff --git a/settings.py b/settings.py
+index ccccccc..ddddddd 100644
+--- a/settings.py
++++ b/settings.py
+@@
+-DEFAULT_TIMEOUT = 30
++DEFAULT_TIMEOUT = 45
+diff --git a/README.md b/README.md
+index eeeeeee..fffffff 100644
+--- a/README.md
++++ b/README.md
+@@
+-Run tests with pytest.
++Run tests with pytest -q.

@@ -1,0 +1,8 @@
+diff --git a/filtering.py b/filtering.py
+index 3333333..4444444 100644
+--- a/filtering.py
++++ b/filtering.py
+@@
+-if value:
++if value is not None:
+     items.append(value)

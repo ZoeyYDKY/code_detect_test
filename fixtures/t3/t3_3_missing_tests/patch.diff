@@ -1,0 +1,13 @@
+diff --git a/math_utils.py b/math_utils.py
+index 1111111..2222222 100644
+--- a/math_utils.py
++++ b/math_utils.py
+@@
+ def max_value(nums):
+-    current = nums[0]
++    if not nums:
++        raise ValueError("nums must not be empty")
++    current = nums[0]
+     for x in nums:
+         if x > current:
+             current = x

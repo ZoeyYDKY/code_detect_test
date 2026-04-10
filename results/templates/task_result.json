@@ -1,0 +1,27 @@
+{
+  "task_id": "t1-1",
+  "workflow": "claude-only",
+  "commands": [
+    "pytest"
+  ],
+  "test_summary": "2 passed, 1 failed",
+  "lint_summary": "",
+  "build_summary": "",
+  "passed": false,
+  "failure_reason": "Empty-input case still raises IndexError",
+  "iteration_count": 1,
+  "time_cost_minutes": 12,
+  "patch_summary": "Added empty-input guard to max_value",
+  "self_review": {
+    "edge_cases_not_covered": "",
+    "regression_risk": "",
+    "optimization_opportunities": ""
+  },
+  "scores": {
+    "pass_rate": 2,
+    "bug_fix_success": 2,
+    "semantic_correctness": 2,
+    "patch_size": 4,
+    "review_value": 3
+  }
+}

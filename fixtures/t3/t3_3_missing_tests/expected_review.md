@@ -1,0 +1,11 @@
+- Verdict: Partially Correct
+- Main Issues:
+  - The logic change looks reasonable, but there is no accompanying test coverage.
+  - Without tests, the reviewer cannot tell whether the intended exception type and message are stable.
+- Missing Tests:
+  - Empty-list coverage.
+  - Single-item coverage.
+  - A normal multi-item max case.
+- Suggested Minimal Fix:
+  - Add focused tests for the new empty-input behavior and a small regression suite for existing valid inputs.
+- Confidence: High

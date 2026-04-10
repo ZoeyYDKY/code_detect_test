@@ -1,0 +1,27 @@
+{
+  "round_id": "round1",
+  "task_id": "t2-3",
+  "workflow": "claude-only",
+  "status": "not-started",
+  "commands": [],
+  "test_summary": "",
+  "lint_summary": "",
+  "build_summary": "",
+  "passed": null,
+  "failure_reason": "",
+  "iteration_count": 0,
+  "time_cost_minutes": 0,
+  "patch_summary": "",
+  "self_review": {
+    "edge_cases_not_covered": "",
+    "regression_risk": "",
+    "optimization_opportunities": ""
+  },
+  "scores": {
+    "pass_rate": null,
+    "bug_fix_success": null,
+    "semantic_correctness": null,
+    "patch_size": null,
+    "review_value": null
+  }
+}

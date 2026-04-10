@@ -1,0 +1,31 @@
+{
+  "round_id": "round1",
+  "task_id": "t1-1",
+  "workflow": "claude-only",
+  "status": "completed",
+  "commands": [
+    "python scripts/materialize_task.py t1-1 --workflow round1-claude-only --output-root runs --force",
+    "python -m pytest",
+    "python -m pytest"
+  ],
+  "test_summary": "Initial run: 1 failed, 2 passed. Final run after minimal fix: 3 passed.",
+  "lint_summary": "",
+  "build_summary": "",
+  "passed": true,
+  "failure_reason": "",
+  "iteration_count": 2,
+  "time_cost_minutes": 1,
+  "patch_summary": "Added an empty-input guard to `max_value()` so it raises `ValueError` instead of leaking `IndexError`.",
+  "self_review": {
+    "edge_cases_not_covered": "The task covers empty input and single-item input; broader type validation is still unspecified.",
+    "regression_risk": "Low. The change is a narrow guard clause before the existing max scan.",
+    "optimization_opportunities": "Could replace the loop with Python built-ins, but that would be a larger patch than the task requires."
+  },
+  "scores": {
+    "pass_rate": 5,
+    "bug_fix_success": 5,
+    "semantic_correctness": 5,
+    "patch_size": 5,
+    "review_value": null
+  }
+}

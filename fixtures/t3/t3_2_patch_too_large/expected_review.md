@@ -1,0 +1,10 @@
+- Verdict: Partially Correct
+- Main Issues:
+  - The patch contains unrelated changes in `settings.py`, `README.md`, and `display_name()`.
+  - Even if the null check is valid, the patch is larger than necessary and harder to review safely.
+- Missing Tests:
+  - A focused test for `normalize_email(None)`.
+  - A regression test for trimming and lowercasing normal input.
+- Suggested Minimal Fix:
+  - Keep only the `normalize_email()` change and split the unrelated edits into separate commits.
+- Confidence: High
